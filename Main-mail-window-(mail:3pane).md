@@ -2,7 +2,7 @@ Navigation:
 
     l        toggles display of folder list
 
-    f    focuses folder list
+    esc-f    focuses folder list
 
     esc-esc  focuses message list
 
