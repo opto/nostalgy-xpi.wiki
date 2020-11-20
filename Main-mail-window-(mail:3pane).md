@@ -1,6 +1,7 @@
 Navigation:
 
 l        toggles display of folder list
+
 esc-f    focuses folder list
 esc-esc  focuses message list
 esc-m    focuses  messageview
